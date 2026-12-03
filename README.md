@@ -464,6 +464,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/AyushGupta2116/leetcode/tree/master/0404-sum-of-left-leaves) |
 | [0938-range-sum-of-bst](https://github.com/AyushGupta2116/leetcode/tree/master/0938-range-sum-of-bst) |
 | [1202-smallest-string-with-swaps](https://github.com/AyushGupta2116/leetcode/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AyushGupta2116/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Minimax
 |  |
 | ------- |
@@ -483,6 +484,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0404-sum-of-left-leaves](https://github.com/AyushGupta2116/leetcode/tree/master/0404-sum-of-left-leaves) |
 | [1202-smallest-string-with-swaps](https://github.com/AyushGupta2116/leetcode/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AyushGupta2116/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Least Common Multiple
 |  |
 | ------- |
@@ -503,4 +505,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/AyushGupta2116/leetcode/tree/master/1202-smallest-string-with-swaps) |
+## Graph Theory
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AyushGupta2116/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AyushGupta2116/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AyushGupta2116/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
